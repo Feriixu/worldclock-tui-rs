@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-12-22
+
 ### Changed
 
 - Updated Chrono to 0.4.46 and refreshed compatible transitive dependencies.
@@ -28,6 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Improved terminal redraw behavior after wide styled cells through the Ratatui update.
 
-[Unreleased]: https://github.com/Feriixu/worldclock-tui-rs/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/Feriixu/worldclock-tui-rs/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/Feriixu/worldclock-tui-rs/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/Feriixu/worldclock-tui-rs/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/Feriixu/worldclock-tui-rs/releases/tag/v1.0.1
